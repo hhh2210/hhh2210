@@ -2,7 +2,7 @@
 
 [Website](https://www.alphaxiv.org/@zhuoyuan-hao) · [Publications](https://hhh2210.github.io/publications/) · [Google Scholar](https://scholar.google.com/citations?user=hjooI9QAAAAJ) · [X](https://x.com/larryhaonlp) · [CV](https://hhh2210.github.io/assets/files/resume-en.pdf) · [hzy2210@gmail.com](mailto:hzy2210@gmail.com)
 
-I publish papers as **Zhuoyuan Hao** and use **Larry Hao** professionally; both names refer to the same person.
+I publish papers as **Zhuoyuan Hao** and use **Larry Hao** professionally(like uid in Tencent:),both names refer to the same person.
 
 Finished my CS degree at **HITSZ in three years** (2023–2026), now an MPhil
 student at **HKUST**. I study the mechanisms behind LLM reasoning: why models
@@ -20,7 +20,7 @@ missing. I show the probabilistic cost, trace the information flow, and turn the
 effect into a prompt-time trick that beats baseline under a fixed token budget.
 → [evidence page](https://hhh2210.github.io/papers/echoes-as-anchors/) · [code](https://github.com/hhh2210/echoes-as-anchors) · [OpenReview](https://openreview.net/forum?id=vndn1Wrult)
 
-**Reward Hacking in Rubric-based RL** (CHERRL) · co-first author.
+**Reward Hacking in Rubric-based RL** (CHERRL) · co-first author, ICLR 2027.
 When an LLM judge hands out the reward, the policy can learn to exploit the
 judge's blind spots instead of actually improving. We built a controllable
 sandbox: inject a known bias, reproduce the hack cleanly, and pin down the exact
